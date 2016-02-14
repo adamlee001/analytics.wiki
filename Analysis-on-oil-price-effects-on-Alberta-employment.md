@@ -1,6 +1,6 @@
 # Analysis on oil price effects on Alberta employment
 ## Using R
-
+<[Read on Google doc](https://docs.google.com/document/d/1ExeQW5jNPOVF7kla-6qGMi1z_VXeNG5KJ7VwPNVtde0/edit?usp=sharing)>
 It is 2016. A lot of people seem to be in agreement that Alberta is suffering economically due to the collapse of oil price since mid-2015.
 
 Using public data for oil prices and Alberta unemployment rates, we can try to analyze if the above sentiment holds.
